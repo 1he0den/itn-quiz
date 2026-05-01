@@ -1,0 +1,611 @@
+{
+  "topicId": "transport-layer",
+  "titleRu": "Транспортный уровень",
+  "sourceModules": [
+    14
+  ],
+  "coverage": [],
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "transport-001",
+      "stem": "PDU для TCP в терминологии курса чаще называют:",
+      "options": [
+        "Кадр L2",
+        "Сегмент",
+        "Пакет IP",
+        "Бит"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-002",
+      "stem": "PDU для UDP типично:",
+      "options": [
+        "Сегмент TCP",
+        "Датаграмма",
+        "BPDU",
+        "LSA"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-003",
+      "stem": "Установление TCP в классической схеме:",
+      "options": [
+        "SYN → SYN-ACK → ACK",
+        "ARP → GARP",
+        "OSPF Hello/DD",
+        "DHCP DORA"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-004",
+      "stem": "UDP не гарантирует на уровне протокола:",
+      "options": [
+        "Доставку/порядок как state machine TCP",
+        "Номера портов",
+        "Инкапсуляцию в IP",
+        "Работу поверх IPv6"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-005",
+      "stem": "Окно TCP отражает (упрощённо):",
+      "options": [
+        "Допустимый объём неподтверждённых данных в передаче",
+        "Размер кадра Ethernet",
+        "Номер VLAN",
+        "Bridge ID STP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-006",
+      "stem": "Мультиплексирование на транспорте:",
+      "options": [
+        "Разные приложения на одном IP различают полем порта",
+        "Разные VLAN в TCP-заголовке",
+        "Разные MAC в UDP",
+        "Разные RID OSPF"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-007",
+      "stem": "Эфемерный порт клиента назначает:",
+      "options": [
+        "Операционная система динамически",
+        "Только вручную админ",
+        "Только DNS",
+        "Только DHCP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-008",
+      "stem": "Well-known порты в учебниках:",
+      "options": [
+        "Малые номера зарезервированы для известных служб (идея курса)",
+        "Только выше 65500",
+        "Только 80",
+        "Не существуют"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-009",
+      "stem": "HTTP по умолчанию (классика):",
+      "options": [
+        "TCP 80",
+        "UDP 80",
+        "TCP 25",
+        "UDP 161"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-010",
+      "stem": "HTTPS по умолчанию:",
+      "options": [
+        "TCP 443",
+        "UDP 443 всегда",
+        "TCP 110",
+        "UDP 514"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-011",
+      "stem": "DNS для запросов часто:",
+      "options": [
+        "UDP 53 (большие ответы могут идти по TCP 53)",
+        "TCP 67",
+        "UDP 69",
+        "TCP 179"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-012",
+      "stem": "SSH обычно:",
+      "options": [
+        "TCP 22",
+        "UDP 22",
+        "TCP 23",
+        "UDP 161"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-013",
+      "stem": "Telnet (небезопасный):",
+      "options": [
+        "TCP 23",
+        "TCP 22",
+        "UDP 514",
+        "TCP 443"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-014",
+      "stem": "SMTP сервер-сервер часто:",
+      "options": [
+        "TCP 25",
+        "UDP 25",
+        "TCP 53",
+        "UDP 123"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-015",
+      "stem": "SNMP агент часто:",
+      "options": [
+        "UDP 161",
+        "TCP 161 всегда везде",
+        "UDP 514",
+        "TCP 22"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-016",
+      "stem": "Syslog классически:",
+      "options": [
+        "UDP 514",
+        "TCP 80",
+        "UDP 53",
+        "TCP 443"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-017",
+      "stem": "TFTP:",
+      "options": [
+        "UDP 69",
+        "TCP 69",
+        "UDP 21",
+        "TCP 20"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-018",
+      "stem": "FTP control:",
+      "options": [
+        "TCP 21",
+        "UDP 21",
+        "TCP 25",
+        "UDP 514"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-019",
+      "stem": "NTP типично:",
+      "options": [
+        "UDP 123",
+        "TCP 123 возможно альтернативно но чаще UDP в введении",
+        "TCP 22",
+        "UDP 161"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-020",
+      "stem": "BGP (вне ITN но порт упомянут часто CCNA intro):",
+      "options": [
+        "TCP 179",
+        "UDP 179",
+        "TCP 443",
+        "UDP 520"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-021",
+      "stem": "Потеря сегмента TCP обычно влечёт:",
+      "options": [
+        "Таймеры повторной передачи/ACK механизм базово",
+        "Удаление ARP",
+        "Выключение STP",
+        "Смену IPv6 на IPv4"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-022",
+      "stem": "Выбор между TCP и UDP для потокового видео в учебном примере:",
+      "options": [
+        "Часто UDP если допустима потеря кадров ради меньшей задержки",
+        "Всегда TCP любой случай без исключений",
+        "Только ICMP",
+        "Только ARP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-023",
+      "stem": "TCP предоставляет «надёжный» транспорт за счёт в т.ч.:",
+      "options": [
+        "Подтверждений и повторных отправок базово в модели",
+        "Только увеличения MTU",
+        "Только мультикаст",
+        "Отказа от портов"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-024",
+      "stem": "Заголовок TCP содержит поля номеров портов?",
+      "options": [
+        "Да",
+        "Нет никогда",
+        "Только в IPv6",
+        "Только в Ethernet"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-025",
+      "stem": "Заголовок UDP содержит порты источника/назначения?",
+      "options": [
+        "Да",
+        "Нет",
+        "Только TTL",
+        "Только Flow Label IPv6 внутри UDP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-026",
+      "stem": "Сокет в модели приложений обычно идентифицируют:",
+      "options": [
+        "Адрес L3 + протокол транспорта + порт",
+        "Только MAC",
+        "Только VLAN",
+        "Только OSPF area"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-027",
+      "stem": "Поле MSS согласования появляется в контексте:",
+      "options": [
+        "TCP и размера сегментов данных относительно MTU канала упрощённо",
+        "STP hello",
+        "VTP revisions",
+        "CDP TLV"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-028",
+      "stem": "Полуступор TCP «закрытие» упрощают как:",
+      "options": [
+        "FIN/ACK диалог между сторонами в учебном плане",
+        "Только RSTP переход в forwarding",
+        "Только gratuitous ARP",
+        "Только BGP notification"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-029",
+      "stem": "Контрольная сумма UDP в IPv4 может быть:",
+      "options": [
+        "0 / отключена в некоторых контекстах реализации/истории",
+        "Всегда обязательна и включена любой узел",
+        "Равна MAC FCS",
+        "Равна RID"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-030",
+      "stem": "Порядок PDU по стеку от приложения вниз в учебном примере:",
+      "options": [
+        "Data → Segment/Datagram → Packet → Frame",
+        "Frame → Packet → Segment → Bit app",
+        "LSA → BPDU → ARP → HTTP",
+        "VLAN tag → RTP → BGP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-031",
+      "stem": "Как UDP определяет приложение получателя?",
+      "options": [
+        "По порту назначения в заголовке UDP",
+        "По полю VLAN",
+        "По DR OSPF",
+        "По bridge priority"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-032",
+      "stem": "Какой протокол ориентирован на соединение:",
+      "options": [
+        "TCP",
+        "UDP",
+        "ICMP",
+        "ARP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-033",
+      "stem": "Какой протокол чаще называют без установления соединения на транспорте:",
+      "options": [
+        "UDP",
+        "TCP",
+        "BGP",
+        "SSH"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-034",
+      "stem": "Механизм скользящего окна относится к:",
+      "options": [
+        "TCP flow control идее",
+        "STP cost",
+        "ARP table",
+        "VTP pruning"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-035",
+      "stem": "Номер порта назначения 443 на сервере обычно означает:",
+      "options": [
+        "Прослушивание HTTPS",
+        "DNS",
+        "SMTP plain",
+        "TFTP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-036",
+      "stem": "Если сервер слушает порт 22, чаще ожидают:",
+      "options": [
+        "SSH",
+        "Telnet",
+        "HTTP",
+        "SNMP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-037",
+      "stem": "Транспорт №37",
+      "options": [
+        "UDP/TCP позволяют нескольким приложениям использовать один IP узла через различные номера портов",
+        "Транспортный уровень никогда не использует номера портов",
+        "Подбор маршрута OSPF определяет порты браузера",
+        "Ethernet FCS включает URL HTTP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-038",
+      "stem": "Транспорт №38",
+      "options": [
+        "UDP/TCP позволяют нескольким приложениям использовать один IP узла через различные номера портов",
+        "Транспортный уровень никогда не использует номера портов",
+        "Подбор маршрута OSPF определяет порты браузера",
+        "Ethernet FCS включает URL HTTP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-039",
+      "stem": "Транспорт №39",
+      "options": [
+        "UDP/TCP позволяют нескольким приложениям использовать один IP узла через различные номера портов",
+        "Транспортный уровень никогда не использует номера портов",
+        "Подбор маршрута OSPF определяет порты браузера",
+        "Ethernet FCS включает URL HTTP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-040",
+      "stem": "Транспорт №40",
+      "options": [
+        "UDP/TCP позволяют нескольким приложениям использовать один IP узла через различные номера портов",
+        "Транспортный уровень никогда не использует номера портов",
+        "Подбор маршрута OSPF определяет порты браузера",
+        "Ethernet FCS включает URL HTTP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-041",
+      "stem": "Транспорт №41",
+      "options": [
+        "UDP/TCP позволяют нескольким приложениям использовать один IP узла через различные номера портов",
+        "Транспортный уровень никогда не использует номера портов",
+        "Подбор маршрута OSPF определяет порты браузера",
+        "Ethernet FCS включает URL HTTP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-042",
+      "stem": "Транспорт №42",
+      "options": [
+        "UDP/TCP позволяют нескольким приложениям использовать один IP узла через различные номера портов",
+        "Транспортный уровень никогда не использует номера портов",
+        "Подбор маршрута OSPF определяет порты браузера",
+        "Ethernet FCS включает URL HTTP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-043",
+      "stem": "Транспорт №43",
+      "options": [
+        "UDP/TCP позволяют нескольким приложениям использовать один IP узла через различные номера портов",
+        "Транспортный уровень никогда не использует номера портов",
+        "Подбор маршрута OSPF определяет порты браузера",
+        "Ethernet FCS включает URL HTTP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-044",
+      "stem": "Транспорт №44",
+      "options": [
+        "UDP/TCP позволяют нескольким приложениям использовать один IP узла через различные номера портов",
+        "Транспортный уровень никогда не использует номера портов",
+        "Подбор маршрута OSPF определяет порты браузера",
+        "Ethernet FCS включает URL HTTP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-045",
+      "stem": "Транспорт №45",
+      "options": [
+        "UDP/TCP позволяют нескольким приложениям использовать один IP узла через различные номера портов",
+        "Транспортный уровень никогда не использует номера портов",
+        "Подбор маршрута OSPF определяет порты браузера",
+        "Ethernet FCS включает URL HTTP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-046",
+      "stem": "Транспорт №46",
+      "options": [
+        "UDP/TCP позволяют нескольким приложениям использовать один IP узла через различные номера портов",
+        "Транспортный уровень никогда не использует номера портов",
+        "Подбор маршрута OSPF определяет порты браузера",
+        "Ethernet FCS включает URL HTTP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-047",
+      "stem": "Транспорт №47",
+      "options": [
+        "UDP/TCP позволяют нескольким приложениям использовать один IP узла через различные номера портов",
+        "Транспортный уровень никогда не использует номера портов",
+        "Подбор маршрута OSPF определяет порты браузера",
+        "Ethernet FCS включает URL HTTP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-048",
+      "stem": "Транспорт №48",
+      "options": [
+        "UDP/TCP позволяют нескольким приложениям использовать один IP узла через различные номера портов",
+        "Транспортный уровень никогда не использует номера портов",
+        "Подбор маршрута OSPF определяет порты браузера",
+        "Ethernet FCS включает URL HTTP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-049",
+      "stem": "Транспорт №49",
+      "options": [
+        "UDP/TCP позволяют нескольким приложениям использовать один IP узла через различные номера портов",
+        "Транспортный уровень никогда не использует номера портов",
+        "Подбор маршрута OSPF определяет порты браузера",
+        "Ethernet FCS включает URL HTTP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "transport-050",
+      "stem": "Транспорт №50",
+      "options": [
+        "UDP/TCP позволяют нескольким приложениям использовать один IP узла через различные номера портов",
+        "Транспортный уровень никогда не использует номера портов",
+        "Подбор маршрута OSPF определяет порты браузера",
+        "Ethernet FCS включает URL HTTP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    }
+  ]
+}

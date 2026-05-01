@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "topics": [
+    {
+      "topicId": "ipv4-network-layer",
+      "titleRu": "Сетевой уровень / IPv4-адресация",
+      "dataPath": "/data/itn/topics/ipv4-network-layer.json",
+      "questionCount": 50,
+      "sourceModules": [
+        8,
+        9,
+        11
+      ]
+    },
+    {
+      "topicId": "ipv6-icmp",
+      "titleRu": "IPv6-адресация / ICMPv6",
+      "dataPath": "/data/itn/topics/ipv6-icmp.json",
+      "questionCount": 50,
+      "sourceModules": [
+        12,
+        13
+      ]
+    },
+    {
+      "topicId": "routing-static",
+      "titleRu": "Маршрутизация / статические маршруты",
+      "dataPath": "/data/itn/topics/routing-static.json",
+      "questionCount": 50,
+      "sourceModules": [
+        8,
+        10,
+        17
+      ]
+    },
+    {
+      "topicId": "ospf",
+      "titleRu": "OSPF (вводный уровень)",
+      "dataPath": "/data/itn/topics/ospf.json",
+      "questionCount": 50,
+      "sourceModules": [
+        8,
+        10
+      ]
+    },
+    {
+      "topicId": "nat",
+      "titleRu": "NAT / PAT (вводный уровень)",
+      "dataPath": "/data/itn/topics/nat.json",
+      "questionCount": 50,
+      "sourceModules": [
+        10,
+        16
+      ]
+    },
+    {
+      "topicId": "transport-layer",
+      "titleRu": "Транспортный уровень",
+      "dataPath": "/data/itn/topics/transport-layer.json",
+      "questionCount": 50,
+      "sourceModules": [
+        14
+      ]
+    },
+    {
+      "topicId": "application-acl",
+      "titleRu": "Прикладной уровень / основы ACL",
+      "dataPath": "/data/itn/topics/application-acl.json",
+      "questionCount": 50,
+      "sourceModules": [
+        15,
+        16
+      ]
+    }
+  ]
+}

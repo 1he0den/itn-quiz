@@ -1,0 +1,612 @@
+{
+  "topicId": "ipv6-icmp",
+  "titleRu": "IPv6-адресация / ICMPv6",
+  "sourceModules": [
+    12,
+    13
+  ],
+  "coverage": [],
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": "ipv6-001",
+      "stem": "Длина IPv6 адреса (биты):",
+      "options": [
+        "32",
+        "64",
+        "128",
+        "160"
+      ],
+      "correctIndex": 2,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-002",
+      "stem": "Link-local начинается с:",
+      "options": [
+        "FD00::/8",
+        "FE80::/10",
+        "2000::/3",
+        "::/0"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-003",
+      "stem": "::1 — это:",
+      "options": [
+        "Anycast",
+        "Multicast",
+        "Одиночный узел loopback",
+        "Подсеть сетевого уровня"
+      ],
+      "correctIndex": 2,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-004",
+      "stem": "ICMPv6 используется в ping6 через:",
+      "options": [
+        "TCP RST",
+        "Echo Request/Reply",
+        "SNMP GET",
+        "STP BDPU"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-005",
+      "stem": "NDP включает:",
+      "options": [
+        "Только BGP",
+        "NS/NA/RS/RA и смежное",
+        "Только syslog",
+        "HTTP/3"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-006",
+      "stem": "RA обычно предоставляет:",
+      "options": [
+        "MAC коммутатора управления только",
+        "Параметры префикса/шлюза/SLAAC",
+        "WPA пароль сырой текст",
+        "STP Root ID"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-007",
+      "stem": "Основной global unicast обычно из:",
+      "options": [
+        "FE80::/10",
+        "2000::/3",
+        "FF00::/8",
+        "127::/8 IPv4 смешано"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-008",
+      "stem": "Сколько блоков по 16 бит в текстовой записи полного вида без сокращений:",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "16"
+      ],
+      "correctIndex": 2,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-009",
+      "stem": "ICMPv6 Packet Too Big помогает при:",
+      "options": [
+        "STP топологию",
+        "Path MTU",
+        "SNMP trap",
+        "LLDP TLV"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-010",
+      "stem": "Одновременно IPv4+IPv6 на хосте — это:",
+      "options": [
+        "PAT только",
+        "Dual stack",
+        "QinQ",
+        "Port security"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-011",
+      "stem": "Сжатие нулевых блоков :: применимо:",
+      "options": [
+        "Сколько угодно раз подряд",
+        "Не более одного раза последовательно нулевых групп типичное правило",
+        "Только в MAC",
+        "Нельзя ни разу"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-012",
+      "stem": "Hop Limit аналогичен по замыслу:",
+      "options": [
+        "TCP window",
+        "IPv4 TTL",
+        "UDP checksum app",
+        "ARP timeout"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-013",
+      "stem": "Neighbor Solicitation запрашивает:",
+      "options": [
+        "MAC по известному IPv6 соседа на канале",
+        "SSL сертификат",
+        "ARP IPv4 копию",
+        "Root bridge ID"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-014",
+      "stem": "SLAAC часто комбинируется с:",
+      "options": [
+        "Только stateful DHCPv6 обязательно",
+        "RA префикс + локальный IID",
+        "Только статическая таблица STP",
+        "Исключительно manual /32"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-015",
+      "stem": "Unique local обычно начинается с:",
+      "options": [
+        "FE80::/10",
+        "FD00::/8",
+        "FF02::/8",
+        "2000::/3"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-016",
+      "stem": "Маршрут по умолчанию IPv6:",
+      "options": [
+        "0.0.0.0/0",
+        "::/0",
+        "/128 ::1",
+        "FE80::/64"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-017",
+      "stem": "Многоадресный all-nodes link-local:",
+      "options": [
+        "FF02::2",
+        "FF02::1",
+        "FF05::1:3",
+        "FF80::1"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-018",
+      "stem": "Для просмотра neighbor IPv6 в концепции курса смотрят:",
+      "options": [
+        "ARP cache IPv4 только",
+        "Таблицу соседей NDP",
+        "CAM без IP",
+        "Только syslog"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-019",
+      "stem": "ICMPv6 Time Exceeded похож по применению на:",
+      "options": [
+        "Проверку CRC только",
+        "Диагностику traceroute аналога",
+        "SYN flood",
+        "VTP pruning"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-020",
+      "stem": "В IPv6 multicast адресация начинается с:",
+      "options": [
+        "FE80::",
+        "FF00::/8",
+        "2001::",
+        "::"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-021",
+      "stem": "Префикс /64 часто отделяет:",
+      "options": [
+        "32 бита сети + 96 IID",
+        "64 бита префикс + 64 IID типично",
+        "128 бит только хост",
+        "16+16"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-022",
+      "stem": "Расширения заголовков IPv6 идут:",
+      "options": [
+        "Внутри MAC",
+        "После базового IPv6 заголовка цепочкой Next Header",
+        "В TCP options всегда",
+        "В DNS ONLY"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-023",
+      "stem": "IPv6 убрал из базового заголовка по сравнению с IPv4 часто выделяемое отличие:",
+      "options": [
+        "Версии поле",
+        "Контрольную сумму заголовка IPv6",
+        "Адресацию",
+        "Ничего"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-024",
+      "stem": "Сообщение Redirect в ICMPv6 может подсказывать:",
+      "options": [
+        "Лучший следующий хоп на канале",
+        "Root bridge STP",
+        "DNSSEC только",
+        "LLDP shutdown"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-025",
+      "stem": "Состояния соседства NDP для изучения концептуально включают идеи:",
+      "options": [
+        "LISTEN/SYN-RECEIVED TCP",
+        "Incomplete/Reachable/Stale/Probe",
+        "Idle/Active BGP",
+        "Blocking/Learning STP"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-026",
+      "stem": "Какой протокол НЕ заменяет ARP в IPv4 при IPv6 на канале:",
+      "options": [
+        "NDP",
+        "NS/NA",
+        "ARP остаётся для IPv4 отдельно",
+        "LLDP"
+      ],
+      "correctIndex": 2,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-027",
+      "stem": "Какой тип адресации не является глобальным unicast по умолчанию:",
+      "options": [
+        "2001:db8::1",
+        "FE80::1 link-local",
+        "2400::/global idea",
+        "2a00::/global idea"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-028",
+      "stem": "В IPv6 запись с ведущими нулями в блоке:",
+      "options": [
+        "Запрещена",
+        "Можно опускать в пределах блока",
+        "Только в MAC",
+        "Только в URL"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-029",
+      "stem": "ICMPv6 Destination Unreachable означает:",
+      "options": [
+        "Успех доставки",
+        "Проблема доставки до получателя/сети",
+        "Готовность TCP",
+        "LLDP neighbor up"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-030",
+      "stem": "Для обнаружения маршрутизаторов узел может послать:",
+      "options": [
+        "RA спонтанно сам",
+        "RS",
+        "BGP OPEN",
+        "VTP advertisement"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-031",
+      "stem": "Префикс документации в примерах часто:",
+      "options": [
+        "2001:db8::/32",
+        "FE80::/10",
+        "FF00::/8",
+        "FC00::/7"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-032",
+      "stem": "Поток (Flow Label) в IPv6 на уровне введения:",
+      "options": [
+        "Идентифицирует поток для QoS обработки на некоторых узлах",
+        "Заменяет TCP порт",
+        "Является MAC OUI",
+        "Это VLAN id"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-033",
+      "stem": "DAD в IPv6 проверяет:",
+      "options": [
+        "Возможный дубль адреса через обмен ND",
+        "Только CRC кадра",
+        "Root bridge ID",
+        "WPA4"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-034",
+      "stem": "Адрес all-routers link-local часто:",
+      "options": [
+        "FF02::1",
+        "FF02::2",
+        "FF05::1:3",
+        "FE80::/10"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-035",
+      "stem": "Почему :: нельзя ставить дважды в одном адресе:",
+      "options": [
+        "Иначе неоднозначность количества нулевых блоков",
+        "Запрещено RFC полностью без исключений",
+        "Только из-за ARP",
+        "Только из-за DNS"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-036",
+      "stem": "Next Header в IPv6 указывает:",
+      "options": [
+        "Следующий заголовок расширения или протокол верхнего уровня",
+        "MAC destination",
+        "VLAN tag",
+        "TCP window"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-037",
+      "stem": "Основная роль ICMPv6 в ND по сравнению с ARP:",
+      "options": [
+        "Расширенный набор функций соседства/маршрута",
+        "Полностью идентичен ARP без отличий",
+        "Только шифрование",
+        "Только syslog"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-038",
+      "stem": "В записях соседства IPv6 важна достижимость для:",
+      "options": [
+        "Пересылки пакетов на L2 следующий hop",
+        "Только HTTP/2",
+        "Только STP",
+        "Только LLDP"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-039",
+      "stem": "Какой адрес НЕ должен маршрутизироваться глобально:",
+      "options": [
+        "2001:db8::/32 как документация",
+        "Реальный GUA провайдера",
+        "Anycast из GUA",
+        "Public unicast"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-040",
+      "stem": "В IPv6 отсутствие фрагментации на пути маршрутизатора означает:",
+      "options": [
+        "Отправитель должен учитывать PMTU",
+        "MTU не важен",
+        "UDP запрещён",
+        "TCP не использует MSS"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-041",
+      "stem": "RS отправляется на:",
+      "options": [
+        "All routers multicast link-local",
+        "Только unicast заранее известному маршрутизатору всегда",
+        "STP root",
+        "DNS 53"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-042",
+      "stem": "RA может предлагать:",
+      "options": [
+        "Префикс/шлюз/флаги управления адресацией",
+        "Сертификат TLS",
+        "MAC learning table",
+        "CAPWAP join"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-043",
+      "stem": "Одно отличие IPv6 от IPv4 в плане broadcast:",
+      "options": [
+        "Нет broadcast как в IPv4; есть multicast",
+        "Идентичны",
+        "Только /32",
+        "Только в Wi‑Fi 6e"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-044",
+      "stem": "В IPv6 поле Traffic Class близко по смыслу к:",
+      "options": [
+        "DSCP/класс обслуживания в IPv4 ToS/DSCP",
+        "MAC OUI",
+        "TCP FIN",
+        "LLDP portId"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-045",
+      "stem": "Если hop limit 1 на входе маршрутизатора:",
+      "options": [
+        "Пакет не пересылается дальше",
+        "Всегда принимается приложением",
+        "Превращается в ARP",
+        "Становится кадром 802.1Q"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-046",
+      "stem": "Адрес вида fe80::/10 на интерфейсе:",
+      "options": [
+        "Link-local, не маршрутизируется за пределы подсети L2",
+        "Глобальный провайдера",
+        "Multicast only",
+        "Только loopback ОС"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-047",
+      "stem": "Какой протокол НЕ транспортирует IPv6 трафик поверх Ethernet напрямую:",
+      "options": [
+        "IPv6 ethertype",
+        "ARP тот же кадр что IPv6",
+        " ICMPv6 внутри IPv6",
+        "UDP внутри IPv6"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-048",
+      "stem": "Какой тип ICMPv6 помогает при недостижимости порта на хосте:",
+      "options": [
+        "Port Unreachable в составе Destination Unreachable",
+        "Echo Reply",
+        "RA",
+        "NS"
+      ],
+      "correctIndex": 0,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-049",
+      "stem": "Какой из адресов точно link-local:",
+      "options": [
+        "2001:db8::1",
+        "fe80::1",
+        "ff02::1",
+        "fd00::1"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    },
+    {
+      "id": "ipv6-050",
+      "stem": "Какой из адресов приватный unique local:",
+      "options": [
+        "2001::1",
+        "fd12:3456::1",
+        "fe80::1",
+        "ff05::1:3"
+      ],
+      "correctIndex": 1,
+      "rationaleRu": ""
+    }
+  ]
+}
